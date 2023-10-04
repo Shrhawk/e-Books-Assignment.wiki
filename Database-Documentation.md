@@ -1,5 +1,3 @@
-## Database Documentation
-
 ### Tables
 
 1. **Category**
