@@ -4,7 +4,7 @@
    - **Table Name:** `category`
    - **Purpose:** Stores product categories.
    - **Columns:**
-     - `name` (String, Unique, Index): The name of the category.
+     - `name` (String, Index): The name of the category.
    - **Relationships:**
      - One-to-Many relationship with the `Product` table. Each category can have multiple associated products.
 
